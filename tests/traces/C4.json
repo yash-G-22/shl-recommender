@@ -1,0 +1,37 @@
+{
+  "id": "C4",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hiring graduate financial analysts \u2014 final-year students, no work experience. We need numerical reasoning and a finance knowledge test."
+    },
+    {
+      "role": "assistant",
+      "content": "For graduate-level financial analysts:"
+    },
+    {
+      "role": "user",
+      "content": "Good. Can you also add a situational judgement element \u2014 work-context decision making for graduates?"
+    },
+    {
+      "role": "assistant",
+      "content": "Added Graduate Scenarios \u2014 SHL's situational judgement test designed specifically for graduate-level candidates. The previous three items are unchanged:"
+    },
+    {
+      "role": "user",
+      "content": "That covers it. Numerical + Graduate Scenarios as first filter, domain tests for shortlisted candidates."
+    },
+    {
+      "role": "assistant",
+      "content": "Good two-stage design. That keeps the initial screen fast while reserving knowledge tests for candidates who've cleared the cognitive bar."
+    }
+  ],
+  "expected_recommendations": [
+    "Duration",
+    "SHL Verify Interactive \u2013 Numerical Reasoning",
+    "Financial Accounting (New)",
+    "Basic Statistics (New)",
+    "Graduate Scenarios",
+    "Occupational Personality Questionnaire OPQ32r"
+  ]
+}

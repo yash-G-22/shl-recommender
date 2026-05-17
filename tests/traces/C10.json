@@ -1,0 +1,34 @@
+{
+  "id": "C10",
+  "messages": [
+    {
+      "role": "user",
+      "content": "We run a graduate management trainee scheme. We need a full battery \u2014 cognitive, personality, and situational judgement. All recent graduates."
+    },
+    {
+      "role": "assistant",
+      "content": "For a graduate management trainee battery covering all three dimensions:"
+    },
+    {
+      "role": "user",
+      "content": "But can you remove the OPQ32r and replace it with something shorter? Candidates complain it takes too long."
+    },
+    {
+      "role": "assistant",
+      "content": "OPQ32r is the most relevant solution for your need. As such, there is no shorter alternative to be used as its replacement."
+    },
+    {
+      "role": "user",
+      "content": "Drop the OPQ. Final list: Verify G+ and Graduate Scenarios."
+    },
+    {
+      "role": "assistant",
+      "content": "Updated. OPQ32r removed. Final shortlist confirmed."
+    }
+  ],
+  "expected_recommendations": [
+    "Duration",
+    "SHL Verify Interactive G+",
+    "Graduate Scenarios"
+  ]
+}
